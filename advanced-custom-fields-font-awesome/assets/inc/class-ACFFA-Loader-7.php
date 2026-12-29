@@ -434,16 +434,16 @@ class ACFFA_Loader_7 {
 				$label = __('Notdog Duo (Solid)', 'acf-font-awesome');
 				break;
 
-			case 'utility_semisolid':
-				$label = __('Utility (Solid)', 'acf-font-awesome');
+			case 'utility_semibold':
+				$label = __('Utility (Semibold)', 'acf-font-awesome');
 				break;
 
-			case 'utility-duo_semisolid':
-				$label = __('Utility Duo (Solid)', 'acf-font-awesome');
+			case 'utility-duo_semibold':
+				$label = __('Utility Duo (Semibold)', 'acf-font-awesome');
 				break;
 
-			case 'utility-fill_semisolid':
-				$label = __('Utility Fill (Solid)', 'acf-font-awesome');
+			case 'utility-fill_semibold':
+				$label = __('Utility Fill (Semibold)', 'acf-font-awesome');
 				break;
 
 			case 'kit_custom':
